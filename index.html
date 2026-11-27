@@ -351,37 +351,8 @@
     .feedback-phone-box a { color: var(--text); font-weight: 800; text-decoration: none; }
 
     .copy-box { background: #F1F3F4; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 14px; font-weight: bold; width: 100%; }
-    .copy-btn { background: #202124; color: #FFF; border: none; padding: 6px 12px; border-radius: 6px; font-size: 12px; cursor: pointer; white-space: nowrap; }
+    .copy-btn { background: #202124; color: #FFF; border: none; padding: 6px 12px; border-radius: 6px; font-size: 12px; cursor: pointer; }
     .copy-btn:hover { background: #3C4043; }
-
-    /* БЛОКИ ОПЛАТЫ КАРТОЙ ЧЕРЕЗ СЕРВИС «КЛИК» */
-    .kleek-pay-box {
-      background: #F8F9FA; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px;
-    }
-    .kleek-pay-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
-    }
-    .kleek-pay-label { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
-    .kleek-pay-amount { font-size: 24px; font-weight: 800; color: #174EA6; }
-    .kleek-comment-code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700;
-      background: #FFFFFF; border: 1px solid var(--border); border-radius: 8px; padding: 5px 9px; color: var(--text);
-      word-break: break-word;
-    }
-    .kleek-checkbox-alert {
-      background: #FFF8E1; border: 1.5px solid #F9AB00; border-left: 5px solid #E37400;
-      border-radius: 12px; padding: 12px 14px; margin-bottom: 12px;
-    }
-    .kleek-alert-title { font-weight: 800; font-size: 13.5px; color: #B06000; margin-bottom: 5px; }
-    .kleek-alert-text { font-size: 13px; line-height: 1.45; color: var(--text); margin-bottom: 8px; }
-    .kleek-checkbox-sample {
-      display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF;
-      border: 1px dashed #E37400; border-radius: 8px; padding: 5px 10px; font-size: 12.5px; font-weight: 700; color: var(--text);
-    }
-    .kleek-check-icon {
-      display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px;
-      border-radius: 4px; background: var(--accent-blue); color: #FFFFFF; font-size: 11px; font-weight: 800;
-    }
 
     .tg-auto-link-box { background: #E8F0FE; border: 1px solid #D2E3FC; border-radius: 12px; padding: 14px; text-align: left; width: 100%; font-size: 13px; line-height: 1.45; color: #1557B0; }
     .tg-bot-btn { display: inline-block; margin-top: 8px; padding: 8px 16px; background: #1A73E8; color: #FFF; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 13px; }
@@ -474,6 +445,96 @@
     .legal-doc-content ul, .legal-doc-content ol {
       padding-left: 20px;
     }
+
+    /* ОПЛАТА КАРТОЙ ЧЕРЕЗ СЕРВИС «КЛИК» */
+    .kleek-pay-box {
+      background: #F8F9FA;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+    .kleek-pay-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .kleek-pay-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .kleek-copy-btn {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .kleek-copy-btn:hover { background: #E8EAED; }
+    .kleek-comment-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .kleek-checkbox-alert {
+      background: #FFF8E1;
+      border: 1.5px solid #F9AB00;
+      border-left: 5px solid #E37400;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+    .kleek-alert-title {
+      font-weight: 800;
+      font-size: 13.5px;
+      color: #B06000;
+      margin-bottom: 4px;
+    }
+    .kleek-alert-text {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .kleek-checkbox-sample {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFFFFF;
+      border: 1px dashed #E37400;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .kleek-check-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: var(--accent-blue);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
   </style>
 </head>
 <body>
@@ -481,7 +542,7 @@
   <!-- ДВУХУРОВНЕВАЯ ШАПКА -->
   <header class="header-bar">
     <div class="header-content">
-
+      
       <!-- УРОВЕНЬ 1 -->
       <div class="header-level-1">
         <div class="brand-box" onclick="switchToNormalCatalog()">
@@ -661,13 +722,12 @@
       <div>
         <div class="footer-col-title">Оплата и доставка</div>
         <div>Доставка по г. Самара курьерской службой (базовая стоимость — <span id="footerDeliveryCost">300</span> ₽, для предзаказов рассчитывается индивидуально).</div>
-        <div>Принимаем к оплате банковские карты (через сервис «Клик») и переводы по QR-коду:</div>
+        <div>Принимаем к оплате банковские карты и переводы по QR-коду:</div>
         <div class="pay-systems-badges">
           <span class="pay-badge">МИР</span>
           <span class="pay-badge">VISA</span>
           <span class="pay-badge">MasterCard</span>
           <span class="pay-badge">СБП</span>
-          <span class="pay-badge">Клик</span>
         </div>
       </div>
 
@@ -677,7 +737,7 @@
           <li><span class="footer-link" onclick="openLegalModal('oferta')">📄 Публичная оферта</span></li>
           <li><span class="footer-link" onclick="openLegalModal('payment_delivery')">💳 Способы оплаты, доставки и правила возврата</span></li>
           <li><span class="footer-link" onclick="openLegalModal('privacy')">🔒 Политика конфиденциальности и обработка персональных данных</span></li>
-          <li><a id="footerTipsLink" class="footer-link" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener">💛 Оставить чаевые команде (Клик)</a></li>
+          <li><a id="footerTipsLink" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener noreferrer" class="footer-link">💛 Оставить чаевые команде («Клик»)</a></li>
         </ul>
         <div style="margin-top:8px; font-size:11px;">
           © СамаРамён. Все цены на сайте указаны в рублях РФ.
@@ -777,7 +837,7 @@
       <div id="orderSuccessContent" class="success-screen" style="display:none;">
         <div class="success-icon">✓</div>
         <h2 style="font-size: 22px; font-weight: 800;">Заказ успешно оформлен!</h2>
-
+        
         <div id="successOrdersListContainer" style="width:100%; display:flex; flex-direction:column; gap:10px;"></div>
 
         <div class="tg-auto-link-box">
@@ -792,7 +852,7 @@
           Телефон для связи с заведением: <a id="successFeedbackPhone" href="tel:"></a>
         </div>
 
-        <a id="tipsDirectLink" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener" class="pay-btn-tips">
+        <a id="tipsDirectLink" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener noreferrer" class="pay-btn-tips">
           💛 Оставить чаевые команде (через «Клик»)
         </a>
       </div>
@@ -856,18 +916,18 @@
         <div class="modal-title" id="cardModalTitle">Оплата картой через «Клик»</div>
         <button class="modal-close" onclick="document.getElementById('cardModal').classList.remove('open')">✕</button>
       </div>
-
-      <p id="cardModalDesc" style="font-size: 14px; line-height: 1.5; color: var(--text); margin-bottom: 12px;">
-        Оплата банковской картой проходит через сервис <strong>«Клик»</strong>. На сайте наценка не добавляется — комиссия сервиса оплачивается на странице «Клик».
+      <p style="font-size: 14px; line-height: 1.5; color: var(--text); margin-bottom: 12px;">
+        Оплата банковской картой проходит через сервис <strong>«Клик»</strong>.
+        <span id="cardFeeNotice">На сайте наценка не добавляется — комиссия сервиса оплачивается на странице «Клик».</span>
       </p>
 
-      <div class="kleek-pay-box">
+      <div style="padding: 12px 14px; background: #E8F0FE; border: 1px solid #D2E3FC; border-radius: 12px; margin-bottom: 12px;">
         <div class="kleek-pay-row">
           <div>
-            <div class="kleek-pay-label">Сумма к оплате картой:</div>
-            <div class="kleek-pay-amount" id="cardExactAmount">0 ₽</div>
+            <div style="font-size: 12px; color: #1557B0;">Сумма к оплате картой:</div>
+            <div style="font-size: 26px; font-weight: 800; color: #174EA6;" id="cardExactAmount">0 ₽</div>
           </div>
-          <button type="button" class="copy-btn" id="btnCopyCardAmount">📋 Скопировать сумму</button>
+          <button type="button" class="kleek-copy-btn" id="btnCopyCardAmount">📋 Скопировать сумму</button>
         </div>
       </div>
 
@@ -875,23 +935,23 @@
         <div class="kleek-alert-title">⚠️ Важно при оплате на сайте «Клик»</div>
         <div class="kleek-alert-text">
           Обязательно <strong>поставьте (и не снимайте) галочку</strong> возле пункта
-          <strong>«Оплата услуг сервиса»</strong>, чтобы оплата заказа прошла в полном объёме.
+          <strong>«Оплата услуг сервиса»</strong>, чтобы оплата заказа зачислилась в полном объёме.
         </div>
         <div class="kleek-checkbox-sample" aria-hidden="true">
-          <span class="kleek-check-icon">✓</span>
+          <span class="kleek-check-box">✓</span>
           <span>Оплата услуг сервиса</span>
         </div>
       </div>
 
       <div class="kleek-pay-box" style="margin-bottom: 16px;">
-        <div class="kleek-pay-label">📌 Укажите в комментарии на сайте «Клик» номер заказа и телефон:</div>
-        <div class="kleek-pay-row" style="margin-top: 6px;">
-          <code class="kleek-comment-code" id="cardOrderCommentText">Заказ SR-000000</code>
-          <button type="button" class="copy-btn" id="btnCopyCardComment">📋 Скопировать</button>
+        <div class="kleek-pay-label">📌 Укажите в комментарии на сайте «Клик» телефон и номер заказа:</div>
+        <div class="kleek-pay-row">
+          <code class="kleek-comment-code" id="cardOrderCommentText">Заказ <span id="cardOrderNumHint"></span></code>
+          <button type="button" class="kleek-copy-btn" id="btnCopyCardComment">📋 Скопировать</button>
         </div>
       </div>
 
-      <a id="cardPayGoBtn" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener" class="add-main-btn" style="display:block; text-align:center; text-decoration:none; background: var(--accent-blue);">
+      <a id="cardPayGoBtn" href="https://app.kleek.ru/?r=samaramyon&w=635968" target="_blank" rel="noopener noreferrer" class="add-main-btn" style="display:block; text-align:center; text-decoration:none; background: var(--accent-blue);">
         Перейти к оплате картой в «Клик» →
       </a>
     </div>
@@ -920,37 +980,11 @@
       CARD_FEE_PERCENT: 0,
       DELIVERY_COST: 300,
       COOKING_FEE: 150,
-      TELEGRAM_BOT_LINK: 'https://t.me/samaramenOrders_bot',
+      TELEGRAM_BOT_LINK: 'https://t.me/samaramen_bot',
       MODIFIER_CATEGORIES: ['Лапша', 'Рисовые клёцки'],
+      // Юридические параметры (можно также задать на листе "Настройки"):
       OGRNIP: '325632700147778',
       LEGAL_ADDRESS: 'Россия, г. Самара, ул. Средне-Садовая, д. 16, кв. 61'
-    };
-
-    // Приоритеты категорий: каталог всегда открывается с рамёнов (Лапша),
-    // а Десерты собраны единым блоком ниже в меню (мороженое -> джемы).
-    const CATEGORY_PRIORITY = {
-      'лапша': 1,
-      'рамены': 1,
-      'рисовые клецки': 2,
-      'токпокки': 2,
-      'супы': 3,
-      'основная': 4,
-      'рис': 5,
-      'салаты и кимчи': 6,
-      'морская капуста': 7,
-      'снэки, печенье, конфеты': 8,
-      'снеки, печенье, конфеты': 8,
-      'напитки': 9,
-      'десерты': 10,
-      'соусы, пасты, приправы и маринады': 11,
-      'топинги': 12,
-      'топпинги': 12,
-      'здоровье': 13,
-      'сувениры и подарки': 14,
-      'товары non food': 15,
-      'декоративная косметика': 16,
-      'уход за кожей': 17,
-      'личная гигиена': 18
     };
 
     const TOPPING_KEYWORD_RULES = [
@@ -988,81 +1022,134 @@
     let currentDishFormat = 'cooked';
     let currentSelectedToppings = new Set();
 
-    let stockCart = [];
-    let preorderCart = [];
-    let lastCreatedOrders = [];
-    let lastOrderPhone = '';
+    const CATEGORY_PRIORITY = {
+      'лапша': 1,
+      'рамены': 1,
+      'рисовые клецки': 2,
+      'токпокки': 2,
+      'основная': 3,
+      'супы': 4,
+      'рис': 5,
+      'салаты и кимчи': 6,
+      'морская капуста': 7,
+      'снэки, печенье, конфеты': 8,
+      'снеки, печенье, конфеты': 8,
+      'напитки': 9,
+      'десерты': 10,
+      'соусы, пасты, приправы и маринады': 11,
+      'топинги': 12,
+      'топпинги': 12,
+      'здоровье': 13,
+      'сувениры и подарки': 14,
+      'товары non food': 15,
+      'декоративная косметика': 16,
+      'уход за кожей': 17,
+      'личная гигиена': 18
+    };
 
-    function normalizeCategoryKey(category) {
-      return String(category || '')
+    function normalizeCategoryKey(cat) {
+      return String(cat || '')
         .trim()
         .toLowerCase()
         .replace(/ё/g, 'е')
         .replace(/\s+/g, ' ');
     }
 
-    function getCategoryRank(category) {
-      const key = normalizeCategoryKey(category);
+    function getCategoryRank(cat) {
+      const key = normalizeCategoryKey(cat);
       return Object.prototype.hasOwnProperty.call(CATEGORY_PRIORITY, key)
         ? CATEGORY_PRIORITY[key]
         : 99;
     }
 
-    // Внутри категории «Десерты» мороженое и прочие десерты идут первыми (1),
-    // а джемы (по названию) аккуратно сгруппированы в конце категории (2).
+    // Внутри категории (например «Десерты») мороженое и десерты идут первыми (1), джемы — единой группой следом (2)
     function getItemSubRank(item) {
-      const name = String(item && item.name ? item.name : '').trim().toLowerCase();
-      return name.includes('джем') ? 2 : 1;
+      const nameLower = String((item && item.name) || '').trim().toLowerCase();
+      return nameLower.includes('джем') ? 2 : 1;
     }
 
-    function compareCatalogItems(a, b) {
-      const catDiff = getCategoryRank(a.category) - getCategoryRank(b.category);
-      if (catDiff !== 0) return catDiff;
+    function sortCatalogProducts(items, sortVal = 'none') {
+      return [...items].sort((a, b) => {
+        if (sortVal === 'desc') {
+          const spDiff = (Number(b.spiciness) || 0) - (Number(a.spiciness) || 0);
+          if (spDiff !== 0) return spDiff;
+        } else if (sortVal === 'asc') {
+          const spDiff = (Number(a.spiciness) || 0) - (Number(b.spiciness) || 0);
+          if (spDiff !== 0) return spDiff;
+        }
 
-      const subDiff = getItemSubRank(a) - getItemSubRank(b);
-      if (subDiff !== 0) return subDiff;
+        const catDiff = getCategoryRank(a.category) - getCategoryRank(b.category);
+        if (catDiff !== 0) return catDiff;
 
-      const nameDiff = String(a.name || '').localeCompare(String(b.name || ''), 'ru');
-      if (nameDiff !== 0) return nameDiff;
+        const subDiff = getItemSubRank(a) - getItemSubRank(b);
+        if (subDiff !== 0) return subDiff;
 
-      return (Number(a.id) || 0) - (Number(b.id) || 0);
+        const nameDiff = String(a.name || '').localeCompare(String(b.name || ''), 'ru');
+        if (nameDiff !== 0) return nameDiff;
+
+        return (Number(a.id) || 0) - (Number(b.id) || 0);
+      });
     }
 
     function getEffectiveCardFeePercent() {
-      const raw = Number(String(CONFIG.CARD_FEE_PERCENT ?? 0).replace(',', '.'));
-      return Number.isFinite(raw) && raw >= 0 ? raw : 0;
+      const raw = CONFIG.CARD_FEE_PERCENT;
+      if (raw === '' || raw === null || raw === undefined) return 0;
+      const num = Number(String(raw).replace(',', '.'));
+      return Number.isFinite(num) && num >= 0 ? num : 0;
     }
 
-    function calcCardTotal(baseSum) {
-      const base = Number(baseSum) || 0;
+    function calcCardAmount(baseAmount) {
+      const base = Number(baseAmount) || 0;
       const pct = getEffectiveCardFeePercent();
       return pct === 0 ? Math.ceil(base) : Math.ceil(base * (1 + pct / 100));
     }
 
-    function getKleekTipsUrl() {
+    function getTipsServiceUrl() {
       return String(CONFIG.TIPS_SERVICE_URL || 'https://app.kleek.ru/?r=samaramyon&w=635968').trim();
     }
 
-    function getKleekCardUrl() {
-      return String(CONFIG.CARD_PAYMENT_URL || '').trim() || getKleekTipsUrl();
+    function getCardPaymentUrl() {
+      return String(CONFIG.CARD_PAYMENT_URL || '').trim() || getTipsServiceUrl();
     }
 
-    function escapeJsAttr(str) {
-      return String(str || '')
-        .replace(/\\/g, '\\\\')
-        .replace(/'/g, "\\'")
-        .replace(/"/g, '&quot;');
+    async function copyTextWithFeedback(text, btnEl, defaultLabel) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(ta);
+      }
+      if (btnEl) {
+        btnEl.textContent = '✓ Скопировано';
+        setTimeout(() => { btnEl.textContent = defaultLabel; }, 1800);
+      }
     }
+
+    let stockCart = [];
+    let preorderCart = [];
+    let lastCreatedOrders = [];
+    let lastOrderPhone = '';
 
     function applyRemoteConfig(remoteCfg) {
-      if (remoteCfg) {
-        Object.assign(CONFIG, remoteCfg);
-      }
+      if (!remoteCfg) return;
+      Object.assign(CONFIG, remoteCfg);
 
-      const tipsUrl = getKleekTipsUrl();
-      CONFIG.TIPS_SERVICE_URL = tipsUrl;
-      CONFIG.CARD_PAYMENT_URL = getKleekCardUrl();
-      CONFIG.CARD_FEE_PERCENT = getEffectiveCardFeePercent();
+      if (remoteCfg.CARD_FEE_PERCENT !== undefined && remoteCfg.CARD_FEE_PERCENT !== '') {
+        const parsedFee = Number(String(remoteCfg.CARD_FEE_PERCENT).replace(',', '.'));
+        CONFIG.CARD_FEE_PERCENT = Number.isFinite(parsedFee) && parsedFee >= 0 ? parsedFee : 0;
+      }
+      if (!CONFIG.TIPS_SERVICE_URL || CONFIG.TIPS_SERVICE_URL === '#') {
+        CONFIG.TIPS_SERVICE_URL = 'https://app.kleek.ru/?r=samaramyon&w=635968';
+      }
+      if (!CONFIG.CARD_PAYMENT_URL || CONFIG.CARD_PAYMENT_URL === '#') {
+        CONFIG.CARD_PAYMENT_URL = CONFIG.TIPS_SERVICE_URL;
+      }
 
       const logoEl = document.getElementById('brandLogo');
       if (logoEl && CONFIG.LOGO_URL) logoEl.src = CONFIG.LOGO_URL;
@@ -1095,17 +1182,17 @@
         footerAddrEl.textContent = `Адрес: ${CONFIG.LEGAL_ADDRESS}`;
       }
 
-      const tipsDirectLink = document.getElementById('tipsDirectLink');
-      if (tipsDirectLink) tipsDirectLink.href = tipsUrl;
-
-      const footerTipsLink = document.getElementById('footerTipsLink');
-      if (footerTipsLink) footerTipsLink.href = tipsUrl;
-
       const botBtn = document.getElementById('successBotLinkBtn');
       if (botBtn && CONFIG.TELEGRAM_BOT_LINK) botBtn.href = CONFIG.TELEGRAM_BOT_LINK;
 
       const cookedTag = document.querySelector('#formatCooked .format-price-tag');
       if (cookedTag) cookedTag.textContent = `+${CONFIG.COOKING_FEE} ₽`;
+
+      const tipsUrl = getTipsServiceUrl();
+      const tipsDirectEl = document.getElementById('tipsDirectLink');
+      if (tipsDirectEl) tipsDirectEl.href = tipsUrl;
+      const footerTipsEl = document.getElementById('footerTipsLink');
+      if (footerTipsEl) footerTipsEl.href = tipsUrl;
     }
 
     // Модальные окна с юридической информацией для интернет-эквайринга
@@ -1142,8 +1229,8 @@
         titleEl.textContent = 'Оплата, доставка и возврат';
         bodyEl.innerHTML = `
           <h4>1. Способы оплаты и безопасность платежей</h4>
-          <p>Принимаем к оплате карты платёжных систем <strong>VISA, MasterCard, МИР</strong> через сервис <strong>«Клик»</strong>, а также быстрые платежи через <strong>СБП (Систему быстрых платежей)</strong> по QR-коду.</p>
-          <p>Чтобы оплатить заказ банковской картой, выберите оплату картой через «Клик», укажите сумму заказа и комментарий (номер заказа и телефон), а на странице «Клик» поставьте галочку возле пункта «Оплата услуг сервиса» и введите реквизиты карты:</p>
+          <p>Принимаем к оплате карты платёжных систем <strong>VISA, MasterCard, МИР</strong>, а также быстрые платежи через <strong>СБП (Систему быстрых платежей)</strong> по QR-коду.</p>
+          <p>Чтобы оплатить товар банковской картой, выберите этот способ оплаты при оформлении заказа. Далее перейдите на платёжную страницу банка и введите данные вашей банковской карты:</p>
           <ol>
             <li>номер карты;</li>
             <li>срок действия;</li>
@@ -1201,8 +1288,6 @@
     }
 
     window.addEventListener('DOMContentLoaded', () => {
-      try { localStorage.removeItem('samaramen_catalog_cache_v3'); } catch (e) {}
-
       const savedMode = localStorage.getItem('samaramen_view_mode');
       if (savedMode === 'table') setViewMode('table');
 
@@ -1218,10 +1303,7 @@
 
         const savedUser = JSON.parse(localStorage.getItem('samaramen_user') || '{}');
         if (savedUser.address) document.getElementById('inpAddress').value = savedUser.address;
-        if (savedUser.phone) {
-          document.getElementById('inpPhone').value = savedUser.phone;
-          lastOrderPhone = savedUser.phone;
-        }
+        if (savedUser.phone) document.getElementById('inpPhone').value = savedUser.phone;
         if (savedUser.messenger) document.getElementById('inpMessenger').value = savedUser.messenger;
         if (savedUser.email) document.getElementById('inpEmail').value = savedUser.email;
       } catch (e) {}
@@ -1270,8 +1352,8 @@
     }
 
     function setupCatalogData(items) {
-      allProducts = [...items].sort(compareCatalogItems);
-      allToppings = allProducts.filter(p => normalizeCategoryKey(p.category) === 'топинги' || normalizeCategoryKey(p.category) === 'топпинги');
+      allProducts = items;
+      allToppings = allProducts.filter(p => p.category === 'Топинги');
 
       renderCategoryRibbon();
       renderTasteMenu();
@@ -1325,7 +1407,7 @@
       }
 
       ribbon.innerHTML = tabs.map(t => `
-        <div class="cat-chip ${selectedCategory === t.id ? 'active' : ''}" onclick="selectCategory('${escapeJsAttr(t.id)}')">
+        <div class="cat-chip ${selectedCategory === t.id ? 'active' : ''}" onclick="selectCategory('${t.id.replace(/'/g, "\\'")}')">
           ${t.label}
         </div>
       `).join('');
@@ -1462,13 +1544,7 @@
         return true;
       });
 
-      if (sortVal === 'desc') {
-        filteredProducts.sort((a, b) => (b.spiciness - a.spiciness) || compareCatalogItems(a, b));
-      } else if (sortVal === 'asc') {
-        filteredProducts.sort((a, b) => (a.spiciness - b.spiciness) || compareCatalogItems(a, b));
-      } else {
-        filteredProducts.sort(compareCatalogItems);
-      }
+      filteredProducts = sortCatalogProducts(filteredProducts, sortVal);
 
       if (!isDetailMode) renderCatalog();
       else updateNavControls();
@@ -1915,8 +1991,8 @@
       const phone = document.getElementById('inpPhone').value.trim();
       const messenger = document.getElementById('inpMessenger').value.trim();
       const email = document.getElementById('inpEmail').value.trim();
-      lastOrderPhone = phone;
 
+      lastOrderPhone = phone;
       localStorage.setItem('samaramen_user', JSON.stringify({ address, phone, messenger, email }));
 
       const subOrders = [];
@@ -1925,7 +2001,7 @@
       if (includeStock) {
         const itemsSubtotal = stockCart.reduce((acc, c) => acc + c.totalPrice, 0);
         const totalWithDelivery = itemsSubtotal + CONFIG.DELIVERY_COST;
-        const totalCard = calcCardTotal(totalWithDelivery);
+        const totalCard = calcCardAmount(totalWithDelivery);
         subOrders.push({
           orderId: 'SR-' + baseRand, orderType: 'Заказ', items: stockCart,
           itemsSubtotal, deliveryCost: CONFIG.DELIVERY_COST, totalWithDelivery, totalCard
@@ -1935,7 +2011,7 @@
       if (includePreorder) {
         const itemsSubtotal = preorderCart.reduce((acc, c) => acc + c.totalPrice, 0);
         const totalWithDelivery = itemsSubtotal;
-        const totalCard = calcCardTotal(totalWithDelivery);
+        const totalCard = calcCardAmount(totalWithDelivery);
         subOrders.push({
           orderId: 'PRE-' + (baseRand + 1), orderType: 'Предзаказ', items: preorderCart,
           itemsSubtotal, deliveryCost: 0, totalWithDelivery, totalCard
@@ -1969,13 +2045,14 @@
       document.getElementById('orderSuccessContent').style.display = 'flex';
       document.getElementById('cartModalTitle').textContent = 'Заказ принят';
 
-      const tipsDirectLink = document.getElementById('tipsDirectLink');
-      if (tipsDirectLink) tipsDirectLink.href = getKleekTipsUrl();
+      const tipsDirectEl = document.getElementById('tipsDirectLink');
+      if (tipsDirectEl) tipsDirectEl.href = getTipsServiceUrl();
 
+      const safePhone = String(lastOrderPhone || '').replace(/'/g, "\\'");
       const container = document.getElementById('successOrdersListContainer');
       container.innerHTML = lastCreatedOrders.map(o => {
         const isPre = o.orderType === 'Предзаказ';
-        const effectiveCard = calcCardTotal(o.totalWithDelivery);
+        const effectiveCardSum = calcCardAmount(o.totalWithDelivery);
         return `
           <div style="background:#F8F9FA; border:1px solid var(--border); border-radius:12px; padding:14px; text-align:left;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
@@ -1984,11 +2061,11 @@
             </div>
             <div class="copy-box" style="margin-bottom:8px;">
               <span>Номер: ${o.orderId}</span>
-              <button type="button" class="copy-btn" onclick="copyToClipboard('${escapeJsAttr(o.orderId)}', this, '📋 Скопировать')">📋 Скопировать</button>
+              <button type="button" class="copy-btn" onclick="copyToClipboard('${o.orderId}')">📋 Скопировать</button>
             </div>
             ${!isPre ? `
               <div style="display:flex; gap:8px; margin-bottom:8px;">
-                <button type="button" class="pay-btn-sbp" style="padding:10px; font-size:14px;" onclick="openPaymentModalForOrder('${escapeJsAttr(o.orderId)}', ${o.totalWithDelivery}, ${effectiveCard}, '${escapeJsAttr(lastOrderPhone)}')">
+                <button type="button" class="pay-btn-sbp" style="padding:10px; font-size:14px;" onclick="openPaymentModalForOrder('${o.orderId}', ${o.totalWithDelivery}, ${effectiveCardSum}, '${safePhone}')">
                   💳 Оплатить заказ (${o.totalWithDelivery} ₽)
                 </button>
               </div>
@@ -2001,27 +2078,8 @@
       }).join('');
     }
 
-    async function copyToClipboard(text, buttonEl, defaultLabel) {
-      const value = String(text || '');
-      try {
-        await navigator.clipboard.writeText(value);
-      } catch (e) {
-        const ta = document.createElement('textarea');
-        ta.value = value;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); } catch (_) {}
-        document.body.removeChild(ta);
-      }
-      if (buttonEl) {
-        const orig = defaultLabel || buttonEl.textContent;
-        buttonEl.textContent = '✓ Скопировано';
-        setTimeout(() => { buttonEl.textContent = orig; }, 1600);
-      } else {
-        alert('Скопировано в буфер обмена: ' + value);
-      }
+    function copyToClipboard(text) {
+      navigator.clipboard.writeText(text).then(() => { alert('Скопировано в буфер обмена: ' + text); });
     }
 
     function openPaymentModalForOrder(orderId, sbpSum, cardSum, phone) {
@@ -2029,24 +2087,24 @@
       document.getElementById('payModalTitle').textContent = `Оплата заказа ${orderId}`;
 
       const feePct = getEffectiveCardFeePercent();
-      const effectiveCardSum = calcCardTotal(sbpSum);
+      const effectiveCardSum = calcCardAmount(sbpSum);
       const cardBtnText = feePct > 0
         ? `💳 Оплатить картой через «Клик» (+${feePct}% = ${effectiveCardSum} ₽)`
         : `💳 Оплатить картой через «Клик» (${effectiveCardSum} ₽)`;
-      const resolvedPhone = phone || lastOrderPhone || (document.getElementById('inpPhone') ? document.getElementById('inpPhone').value.trim() : '');
+      const safePhone = String(phone || '').replace(/'/g, "\\'");
 
       body.innerHTML = `
         <div style="display:flex; flex-direction:column; gap:12px;">
           <div style="font-size:14px; color:var(--text-muted);">Выберите удобный способ оплаты, затем прикрепите чек об оплате ниже:</div>
           <button type="button" class="pay-btn-sbp" onclick="openSbpModalCustom(${sbpSum})">🏦 Оплатить через СБП (${sbpSum} ₽)</button>
-          <button type="button" class="pay-btn-card" onclick="openCardModalCustom('${escapeJsAttr(orderId)}', ${effectiveCardSum}, '${escapeJsAttr(resolvedPhone)}')">${cardBtnText}</button>
+          <button type="button" class="pay-btn-card" onclick="openCardModalCustom('${orderId}', ${effectiveCardSum}, '${safePhone}')">${cardBtnText}</button>
 
           <div class="receipt-upload-box">
             <div style="font-size:14px; font-weight:800; margin-bottom:6px;">🧾 Загрузить чек об оплате</div>
             <p style="font-size:12px; color:var(--text-muted); margin-bottom:10px;">Прикрепите скриншот/PDF чека или вставьте ссылку:</p>
             <input type="file" id="custReceiptFile" accept="image/*,.pdf" style="font-size:12px; margin-bottom:8px; display:block; width:100%;">
             <input type="text" id="custReceiptLink" class="form-input" placeholder="Или вставьте ссылку на чек" style="margin-bottom:8px;">
-            <button type="button" class="add-main-btn" onclick="submitCustomerReceipt('${escapeJsAttr(orderId)}')">Отправить чек на проверку</button>
+            <button type="button" class="add-main-btn" onclick="submitCustomerReceipt('${orderId}')">Отправить чек на проверку</button>
           </div>
         </div>
       `;
@@ -2062,41 +2120,43 @@
 
     function openCardModalCustom(orderId, cardSum, phone) {
       const feePct = getEffectiveCardFeePercent();
-      const amountNum = Math.ceil(Number(cardSum) || 0);
-      const cleanOrderId = String(orderId || '').trim();
-      const cleanPhone = String(phone || lastOrderPhone || '').trim();
-      const commentStr = [cleanOrderId ? `Заказ ${cleanOrderId}` : '', cleanPhone].filter(Boolean).join(', ');
-
       const titleEl = document.getElementById('cardModalTitle');
+      const noticeEl = document.getElementById('cardFeeNotice');
+      const amountEl = document.getElementById('cardExactAmount');
+      const commentEl = document.getElementById('cardOrderCommentText');
+      const payBtnEl = document.getElementById('cardPayGoBtn');
+      const copyAmountBtn = document.getElementById('btnCopyCardAmount');
+      const copyCommentBtn = document.getElementById('btnCopyCardComment');
+
       if (titleEl) {
         titleEl.textContent = feePct > 0
           ? `Оплата картой через «Клик» (+${feePct}%)`
           : 'Оплата картой через «Клик»';
       }
-
-      const descEl = document.getElementById('cardModalDesc');
-      if (descEl) {
-        descEl.innerHTML = feePct > 0
-          ? `Оплата банковской картой проходит через сервис <strong>«Клик»</strong> (применяется сбор сайта <strong>+${feePct}%</strong>).`
-          : 'Оплата банковской картой проходит через сервис <strong>«Клик»</strong>. На сайте наценка не добавляется — комиссия сервиса оплачивается галочкой на странице «Клик».';
+      if (noticeEl) {
+        noticeEl.textContent = feePct > 0
+          ? `Применяется сервисный сбор +${feePct}%.`
+          : 'На сайте наценка не добавляется — комиссия сервиса оплачивается на странице «Клик».';
       }
 
-      document.getElementById('cardExactAmount').textContent = `${amountNum} ₽`;
-      document.getElementById('cardOrderCommentText').textContent = commentStr || 'Укажите номер заказа и телефон';
-      document.getElementById('cardPayGoBtn').href = getKleekCardUrl();
+      const numericSum = Math.ceil(Number(cardSum) || 0);
+      if (amountEl) amountEl.textContent = `${numericSum} ₽`;
 
-      const btnCopySum = document.getElementById('btnCopyCardAmount');
-      if (btnCopySum) {
-        btnCopySum.textContent = '📋 Скопировать сумму';
-        btnCopySum.onclick = () => copyToClipboard(String(amountNum), btnCopySum, '📋 Скопировать сумму');
+      const fallbackPhone = (document.getElementById('inpPhone') && document.getElementById('inpPhone').value.trim()) || lastOrderPhone || '';
+      const cleanPhone = String(phone || fallbackPhone).trim();
+      const commentStr = [orderId ? `Заказ ${orderId}` : '', cleanPhone].filter(Boolean).join(', ');
+      if (commentEl) commentEl.textContent = commentStr || 'Укажите номер заказа и телефон';
+
+      if (copyAmountBtn) {
+        copyAmountBtn.textContent = '📋 Скопировать сумму';
+        copyAmountBtn.onclick = () => copyTextWithFeedback(String(numericSum), copyAmountBtn, '📋 Скопировать сумму');
+      }
+      if (copyCommentBtn) {
+        copyCommentBtn.textContent = '📋 Скопировать';
+        copyCommentBtn.onclick = () => copyTextWithFeedback(commentStr, copyCommentBtn, '📋 Скопировать');
       }
 
-      const btnCopyComment = document.getElementById('btnCopyCardComment');
-      if (btnCopyComment) {
-        btnCopyComment.textContent = '📋 Скопировать';
-        btnCopyComment.onclick = () => copyToClipboard(commentStr, btnCopyComment, '📋 Скопировать');
-      }
-
+      if (payBtnEl) payBtnEl.href = getCardPaymentUrl();
       document.getElementById('cardModal').classList.add('open');
     }
 
@@ -2162,9 +2222,9 @@
 
       container.innerHTML = orders.map(o => {
         const isPre = o.orderType === 'Предзаказ';
-        const effectiveCard = calcCardTotal(o.totalSbp);
-        const cancelBtnHtml = o.canCancel ? `<button type="button" class="action-sub-btn danger" onclick="cancelCustomerOrder('${escapeJsAttr(o.orderId)}')">❌ Отменить заказ</button>` : '';
-        const payOrReceiptBtn = (o.status === 'Новый' || o.status === 'Ожидает оплаты') && !isPre ? `<button type="button" class="action-sub-btn primary" onclick="openPaymentModalForOrder('${escapeJsAttr(o.orderId)}', ${o.totalSbp}, ${effectiveCard}, '${escapeJsAttr(o.phone || '')}')">💳 Оплатить / Загрузить чек</button>` : '';
+        const cancelBtnHtml = o.canCancel ? `<button type="button" class="action-sub-btn danger" onclick="cancelCustomerOrder('${o.orderId}')">❌ Отменить заказ</button>` : '';
+        const safeOrderPhone = String(o.phone || '').replace(/'/g, "\\'");
+        const payOrReceiptBtn = (o.status === 'Новый' || o.status === 'Ожидает оплаты') && !isPre ? `<button type="button" class="action-sub-btn primary" onclick="openPaymentModalForOrder('${o.orderId}', ${o.totalSbp}, ${calcCardAmount(o.totalSbp)}, '${safeOrderPhone}')">💳 Оплатить / Загрузить чек</button>` : '';
         const receiptLinkHtml = o.customerReceiptUrl ? `<div style="font-size:12px; margin-top:4px;"><a href="${o.customerReceiptUrl}" target="_blank">🧾 Ваш загруженный чек</a></div>` : '';
         const ourReceiptHtml = o.ourReceiptUrl ? `<div style="font-size:12px; margin-top:4px;"><a href="${o.ourReceiptUrl}" target="_blank">🧾 Кассовый чек заведения</a></div>` : '';
         const statusInfoHtml = o.statusInfo ? `<div style="font-size:12px; color:#1557B0; background:#E8F0FE; padding:6px 10px; border-radius:6px; margin-top:6px;">ℹ️ ${o.statusInfo}</div>` : '';
